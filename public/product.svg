@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Aurora running shoe">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4338ca"/>
+      <stop offset="0.55" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="shoe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e0e7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="660" cy="80" r="190" fill="#ffffff" opacity="0.07"/>
+  <circle cx="110" cy="540" r="230" fill="#ffffff" opacity="0.05"/>
+  <circle cx="660" cy="80" r="120" fill="#ffffff" opacity="0.05"/>
+  <text x="400" y="168" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" letter-spacing="14" fill="#ffffff" opacity="0.92">AURORA</text>
+  <text x="400" y="212" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" letter-spacing="8" fill="#c7d2fe">RUN FURTHER</text>
+  <g>
+    <path d="M138 372 C 250 382 330 348 398 282 C 432 248 472 242 508 272 C 560 316 626 344 688 356 C 714 361 726 378 722 400 L 720 412 C 717 430 702 442 680 442 L 190 442 C 156 442 138 420 140 392 Z" fill="url(#shoe)"/>
+    <path d="M140 392 C 260 400 350 366 420 300 L 452 330 C 384 398 286 428 146 420 Z" fill="#a5b4fc" opacity="0.85"/>
+    <path d="M480 262 L 512 296 M 452 280 L 484 314 M 424 302 L 452 332" stroke="#6366f1" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <rect x="150" y="442" width="560" height="16" rx="8" fill="#1e1b4b" opacity="0.45"/>
+  </g>
+</svg>
