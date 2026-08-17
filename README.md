@@ -1,5 +1,9 @@
 # Adaptive Layout Engine
 
+## 🚀 Live Demo
+
+### 🔗 **[https://flam-vert-omega.vercel.app/](https://flam-vert-omega.vercel.app/)**
+
 ## Overview
 
 One declarative ad specification is resolved into different layouts based on surface
@@ -58,7 +62,7 @@ npm run verify
    `prefers-reduced-motion` accessibility rule), and the renderer simply paints the
    resolved boxes.
 
-Live Demo: [ADD VERCEL URL AFTER DEPLOYMENT]
+**Live Demo:** [https://flam-vert-omega.vercel.app/](https://flam-vert-omega.vercel.app/)
 
 ## Architecture
 
